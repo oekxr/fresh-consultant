@@ -1,11 +1,12 @@
 # Tema WordPress Fresh Consultant
 
-## Cara install
-1. Siapkan WordPress 6.x dengan PHP 7.4+ (lokal: LocalWP atau XAMPP).
-2. Buka Tampilan > Tema > Tambah Baru > Unggah Tema, pilih `fresh-consultant.zip`, lalu Aktifkan.
-3. Saat aktivasi, tema membuat halaman Daftar, Tentang Kami, Artikel, Aktivitas, Kontak, serta 3 contoh pelatihan.
-4. Buka Pengaturan > Permalink, pilih "Nama tulisan", Simpan.
-5. Jika beranda belum menampilkan daftar pelatihan, pastikan tema sudah aktif (`front-page.php` dipakai otomatis).
+## Cara Instalasi
+1. **Unduh file tema.** Klik tombol **Code**, kemudian pilih **Download ZIP** untuk mengunduh file tema.
+2. Siapkan WordPress versi 6.x dengan PHP 7.4 atau lebih baru. WordPress dapat dijalankan secara lokal menggunakan LocalWP atau XAMPP.
+3. Buka Dashboard WordPress, pilih **Tampilan > Tema > Tambah Tema > Unggah Tema**, kemudian pilih file `fresh-consultant.zip` dan klik **Instal Sekarang**. Setelah instalasi selesai, klik **Aktifkan**.
+4. Saat tema diaktifkan, sistem akan membuat beberapa halaman secara otomatis, yaitu Daftar, Tentang Kami, Artikel, Aktivitas, dan Kontak, serta menambahkan tiga contoh data pelatihan.
+5. Buka **Pengaturan > Permalink**, pilih opsi **Nama tulisan**, kemudian klik **Simpan Perubahan**.
+6. Jika halaman beranda belum menampilkan daftar pelatihan, pastikan tema Fresh Consultant sudah aktif. Template `front-page.php` akan digunakan secara otomatis sebagai halaman beranda.
 
 ## Penggunaan
 - Daftar pelatihan: beranda (pencarian, filter, urutan, paginasi).
