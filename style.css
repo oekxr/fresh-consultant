@@ -1,0 +1,58 @@
+/*
+Theme Name: Fresh Consultant
+Description: Tema pelatihan PT Fresh Galang Mandiri.
+Version: 1.0
+Requires PHP: 7.4
+Text Domain: fresh
+*/
+:root{--n:#000d26;--b:#1f4da3;--bg:#f8f9fb;--soft:#e7eef8;--line:#d9dde3}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;font:15px/1.65 Inter,sans-serif;background:#fff;color:#222}
+h1,h2,h3,h4,.btn,label{font-family:Montserrat,sans-serif;line-height:1.3}
+a{color:inherit;text-decoration:none}img{max-width:100%}
+.wrap{width:min(1200px,100% - 40px);margin:auto}
+.top{position:relative;z-index:5;padding:14px 0}.top .wrap{display:flex;align-items:center;gap:40px}
+.logo img{width:120px;display:block}
+.menu{flex:1}.menu ul{display:flex;gap:32px;list-style:none;margin:0;padding:0}.menu li{position:relative}
+.menu .sub-menu{display:none;position:absolute;flex-direction:column;gap:6px;background:#fff;color:#222;padding:14px;min-width:200px;box-shadow:0 8px 24px #0002}
+.menu li:hover>.sub-menu,.menu li:focus-within>.sub-menu{display:flex}
+.burger{display:none;margin-left:auto;font-size:26px;background:none;border:0;color:inherit}
+.btn{display:inline-block;background:var(--b);color:#fff;border:0;border-radius:40px;padding:13px 24px;font-weight:700;cursor:pointer;transition:.2s}
+.btn:hover{background:#163b82;transform:translateY(-2px)}.btn:disabled{opacity:.6}
+.home .top{position:absolute;width:100%;color:#fff}.home .top .logo img,.foot .logo img{filter:brightness(0) invert(1)}
+.hero{min-height:480px;display:flex;align-items:flex-end;padding-bottom:130px;color:#fff;background:var(--n) center/cover}
+.hero h1{font-size:clamp(24px,3.4vw,36px);border-left:9px solid var(--b);padding-left:18px;margin:0;max-width:640px;animation:in .8s both}
+@keyframes in{from{opacity:0;transform:translateY(20px)}}
+.sec{padding:60px 0}.alt{background:var(--soft)}.gray{background:var(--bg)}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:30px;padding:12px 18px;font:inherit;background:#fff}
+.search{display:flex;gap:12px;margin-bottom:14px}.search .btn{white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:10px}.filters select{width:auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:10px;box-shadow:0 4px 18px #0000000d;transition:.2s;position:relative}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0002}
+.card img{width:80px;height:80px;object-fit:cover;border-radius:12px}.card h3{font-size:14px;margin:0}.card small{display:block;color:#999}
+.tag{position:absolute;top:10px;left:10px;background:var(--b);color:#fff;font-size:11px;padding:2px 9px;border-radius:20px}
+.pages{display:flex;justify-content:center;gap:8px;margin-top:36px}.pages>*{min-width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--line);border-radius:30px;background:#fff}.pages .current,.pages .prev,.pages .next{background:var(--b);color:#fff}
+.intro{display:grid;grid-template-columns:3fr 2fr;gap:30px;align-items:center;padding:30px 0}.intro img{width:100%;border-radius:16px}
+.note{background:var(--soft);color:var(--b);padding:8px 14px;border-radius:8px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:50px}
+.tabs{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:4}.tabs .wrap{display:flex;gap:28px;overflow-x:auto;white-space:nowrap}.tabs a{padding:14px 0;border-bottom:3px solid #fff;font-weight:600}.tabs a.on{border-color:var(--b);color:var(--b)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:30px;align-items:start}
+.box{border:1px solid var(--line);border-radius:16px;padding:20px;position:sticky;top:70px}
+.list{background:var(--bg);list-style:none;padding:8px 18px;border-radius:0 0 10px 10px;margin:0 0 14px}.list li{padding:9px 0;border-bottom:1px solid #eee}.list li:before{content:"✓";color:var(--b);margin-right:10px}
+summary{background:#eef1f5;padding:14px 18px;font-weight:700;cursor:pointer}
+.table{overflow-x:auto}table{width:100%;border-collapse:collapse}th{background:var(--n);color:#fff}th,td{padding:12px;text-align:left;border-bottom:1px solid var(--line)}
+.field{margin-bottom:16px}label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}.req:after{content:" *";color:#d22}
+.bad{border-color:#d22;animation:shake .3s}.err{color:#d22;font-size:12px}@keyframes shake{50%{transform:translateX(6px)}}
+.reg{display:grid;grid-template-columns:360px 1fr;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px #0000000f}
+.side{background:linear-gradient(var(--n),var(--b));color:#fff;display:flex;flex-direction:column;justify-content:space-between}.side div{padding:30px}.side h1{font-size:34px;margin:0}.side img{width:100%;display:block}
+.reg form{padding:50px 32px}.bar{display:flex;gap:18px}.bar i{flex:1;height:7px;border-radius:9px;background:#e4e4e4;transition:.4s}.bar i.on{background:#22c55e}
+.step{display:none;border:0;padding:0;margin:0;min-width:0}.step.on{display:block;animation:in .4s}.step h3{color:var(--b);border-bottom:1px solid var(--line);padding-bottom:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.nav-step{display:flex;justify-content:space-between;margin-top:24px}
+.hp{position:absolute;left:-9999px}
+.toast{position:fixed;right:20px;bottom:20px;z-index:99;max-width:340px;padding:14px 20px;border-radius:12px;color:#fff;background:#15803d;animation:in .3s}.toast.fail{background:#b91c1c}
+.foot{background:var(--n);color:#fff;padding:70px 0 30px}.foot .cols3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.foot h4{color:#7d98d8}.foot ul{list-style:none;padding:0}.foot .copy{border-top:1px solid #ffffff44;padding-top:24px;margin-top:40px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.cols,.reg,.intro,.foot .cols3{grid-template-columns:1fr}.box{position:static}.burger{display:block}.top .wrap{flex-wrap:wrap;gap:10px}.menu{display:none;flex-basis:100%;order:3;background:var(--n);color:#fff;padding:16px;border-radius:12px}.menu.open{display:block}.menu ul{flex-direction:column;gap:10px}.top .cta{display:none}.side img{display:none}}
+@media(max-width:600px){.grid,.two{grid-template-columns:1fr}.search{flex-direction:column}.reg form{padding:28px 18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+[hidden]{display:none!important}
